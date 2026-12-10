@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1795022711764,
+  "timestamp": 1796940887636,
   "index": "/index.csr.html",
   "assetGroups": [
     {
@@ -99,6 +99,7 @@
         "/assets/hero/image9-640.webp",
         "/assets/logos/LOGO_WHITE-WITHOUT_BACKGROUND-180.webp",
         "/assets/logos/LOGO_WHITE-WITHOUT_BACKGROUND-90.webp",
+        "/bimi-logo.svg",
         "/icons/icon-128x128.png",
         "/icons/icon-144x144.png",
         "/icons/icon-152x152.png",
@@ -161,6 +162,7 @@
     "/assets/hero/image9-640.webp": "f570b0cd8311f4e52577d37f5f53eaa33f18e0cc",
     "/assets/logos/LOGO_WHITE-WITHOUT_BACKGROUND-180.webp": "9b83ec3c360f110ec8bd1c13da5101cf146b4e1a",
     "/assets/logos/LOGO_WHITE-WITHOUT_BACKGROUND-90.webp": "a3eb11e68a4faaee85500202780616c748905382",
+    "/bimi-logo.svg": "8bbe5e488d07fec9e8abc8b1cb33959a6accebff",
     "/chunk-2NFLSA4Y.js": "a26cd3e959939fe26b8cfc160ad681ba7b6b4468",
     "/chunk-C6VWW6MU.js": "227ef04377158afac049a73a12b16649125932bd",
     "/icons/icon-128x128.png": "f912963bdc6d5a38d8f1dd0afbaab2ce8d657acb",

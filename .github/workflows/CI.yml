@@ -39,6 +39,7 @@ jobs:
                   name: dist
                   path: dist/novarutra_front/browser
                   retention-days: 1
+                  include-hidden-files: true
                   if-no-files-found: error
 
     deploy:
